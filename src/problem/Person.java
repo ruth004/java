@@ -7,6 +7,7 @@ import java.util.ArrayList;
 public class Person {
     private ArrayList<Problem> listOfProblem = new ArrayList<>();
     public void addProblem(Problem problem){
+
         this.listOfProblem.add(problem);
     }
     public void solveProblem(Problem problem){

@@ -17,9 +17,5 @@ public enum GoePoliticalZoneEnum {
         return this.state;
     }
 
-    public class SOUTH_WEST {
-    }
-
-
 
 }

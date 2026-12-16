@@ -12,6 +12,7 @@ public class Problem {
     }
 
     public String getName() {
+
         return name;
     }
 
@@ -30,6 +31,7 @@ public class Problem {
     }
 
     public boolean isStatus() {
+
         return status;
     }
 
