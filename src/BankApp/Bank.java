@@ -28,13 +28,12 @@ public class Bank {
         return null;
     }
 
-    public String withdraw(int accountnumber,int accountpin) {
+    public String withdraw(int accountnumber,int accountpin, int amount) {
 
         for (int count = 0; count < accounts.size(); count++) {
 
             if (this.accounts.get(count).getAccountNumber() == accountnumber) {
                 if (this.accounts.get(count).getAccountPin() == accountpin) {
-                    int amount = 0;
                     this.accounts.get(count).withdraw(amount);
                     return "successful";
 

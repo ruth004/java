@@ -1,5 +1,8 @@
 package BankApp;
 
+import exceptions.bankapp.InsufficientFundsException;
+import exceptions.bankapp.InvalidAmountException;
+
 public class Account {
     private String accountName;
     private int  accountNumber = 1001;
@@ -44,20 +47,30 @@ public class Account {
     }
 
     public int accountDeposit(int amount){
-        if(amount > 0){
-            this.accountBalance = accountBalance + amount;
+
+        if(amount <= 0) {
+            throw new InvalidAmountException("invalid deposit amount");
         }
-        return this.accountBalance;
+
+            accountBalance = accountBalance + amount;
+
+        return accountBalance;
     }
 
     public void withdraw(int amount) {
-        if(amount <= accountBalance){
-            this.accountBalance = accountBalance - amount;
+
+        if(amount <=0){
+            throw new InvalidAmountException("Invalid Withdrawal amount");
+        }
+        if(amount > accountBalance) {
+            throw new InsufficientFundsException("Insufficientfunds");
+        }
+            accountBalance = accountBalance - amount;
 
         }
 
 
         }
 
-    }
+
 

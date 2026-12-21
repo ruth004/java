@@ -7,7 +7,7 @@ public class MainApplication {
     private static Diary diary;
     private static Diaries diaries = new Diaries();
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws Exception {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Welcome to Diary App");
 

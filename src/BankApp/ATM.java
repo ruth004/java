@@ -50,10 +50,12 @@ import java.util.Scanner;
                         int withdrawAccountNumber = input.nextInt();
 
                         System.out.println("Enter Amount to Withdraw");
-
                         int withdrawal = input.nextInt();
 
-                        System.out.println(bank.withdraw(withdrawAccountNumber, withdrawal));
+                        System.out.println("Enter pin");
+                        int pin = input.nextInt();
+
+                        System.out.println(bank.withdraw(withdrawAccountNumber, withdrawal, pin));
 
                         break;
 

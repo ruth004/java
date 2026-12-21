@@ -12,13 +12,14 @@ import java.util.List;
 
         public Diary findByUsername(String username) {
             for (Diary diary : diaries) {
-                if (diary.getUsername().equals(username))
+                if (diary.getUsername().equals(username)){
                     return diary;
+                }
             }
-            throw new IllegalArgumentException("Diary not found");
+            return null;
         }
 
-        public void delete(String username, String password) {
+        public void delete(String username, String password) throws Exception {
             Diary diary = findByUsername(username);
             diary.unlockDiary(password);
             diaries.remove(diary);
