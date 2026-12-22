@@ -1,4 +1,4 @@
-package DiaryApp;
+package DiaryApp.src;
 
 import java.time.LocalDateTime;
 

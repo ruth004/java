@@ -1,7 +1,7 @@
-package BankApp;
+package BankApp.src;
 
-import exceptions.bankapp.InsufficientFundsException;
-import exceptions.bankapp.InvalidAmountException;
+import BankApp.exception.bankapp.InsufficientFundsException;
+import BankApp.exception.bankapp.InvalidAmountException;
 
 public class Account {
     private String accountName;

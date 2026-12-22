@@ -1,5 +1,7 @@
-package DiaryApp;
+package DiaryApp.test;
 
+import DiaryApp.src.Diaries;
+import DiaryApp.src.Diary;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 

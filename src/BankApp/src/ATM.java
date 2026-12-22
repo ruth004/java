@@ -1,4 +1,4 @@
-package BankApp;
+package BankApp.src;
 
 import java.util.Scanner;
 

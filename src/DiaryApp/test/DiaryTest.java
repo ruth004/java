@@ -1,6 +1,8 @@
 
-    package DiaryApp;
+    package DiaryApp.test;
 
+    import DiaryApp.src.Diary;
+    import DiaryApp.src.Entry;
     import org.junit.jupiter.api.Test;
 
     import java.util.ArrayList;

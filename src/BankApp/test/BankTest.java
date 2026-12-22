@@ -1,8 +1,8 @@
-package BankApp;
+package BankApp.test;
 
+import BankApp.src.Bank;
+import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
-
-import static org.junit.jupiter.api.Assertions.*;
 
 public class BankTest {
 
@@ -11,7 +11,7 @@ public class BankTest {
             Bank bank = new Bank();
             int accountNumber = bank.registerAccount("Ada", 1234);
 
-            assertTrue(accountNumber >= 1 && accountNumber <= 10);
+            Assertions.assertTrue(accountNumber >= 1 && accountNumber <= 10);
         }
 
         @Test
@@ -19,7 +19,7 @@ public class BankTest {
             Bank bank = new Bank();
             int accountNumber = bank.registerAccount("Ada", 1234);
 
-            assertEquals(0, bank.checkBalance(accountNumber, 1234));
+            Assertions.assertEquals(0, bank.checkBalance(accountNumber, 1234));
         }
 
 
@@ -30,8 +30,8 @@ public class BankTest {
 
             String result = bank.depositInToAnAccount(accountNumber, 5000);
 
-            assertEquals("successful", result);
-            assertEquals(5000, bank.checkBalance(accountNumber, 1234));
+            Assertions.assertEquals("successful", result);
+            Assertions.assertEquals(5000, bank.checkBalance(accountNumber, 1234));
         }
 
         @Test
@@ -41,7 +41,7 @@ public class BankTest {
 
             String result = bank.depositInToAnAccount(999, 5000);
 
-            assertEquals("unsuccessful", result);
+            Assertions.assertEquals("unsuccessful", result);
         }
         @Test
         public void testWithdrawWithCorrectPinIsSuccessful() {
@@ -51,7 +51,7 @@ public class BankTest {
 
             String result = bank.withdraw(accountNumber, 1234, 600);
 
-            assertEquals("successful", result);
+            Assertions.assertEquals("successful", result);
         }
 
         @Test
@@ -62,7 +62,7 @@ public class BankTest {
 
             String result = bank.withdraw(accountNumber, 9999, 700);
 
-            assertNotEquals("successful", result);
+            Assertions.assertNotEquals("successful", result);
         }
 
         @Test
@@ -72,7 +72,7 @@ public class BankTest {
 
             String result = bank.deleteAccount(accountNumber);
 
-            assertEquals("Account deleted successfully", result);
+            Assertions.assertEquals("Account deleted successfully", result);
         }
 
         @Test
@@ -82,7 +82,7 @@ public class BankTest {
 
             String result = bank.deleteAccount(999);
 
-            assertEquals("Account not found", result);
+            Assertions.assertEquals("Account not found", result);
         }
 
         @Test
@@ -91,7 +91,7 @@ public class BankTest {
             int accountNumber = bank.registerAccount("Ada", 1234);
             bank.depositInToAnAccount(accountNumber, 2000);
 
-            assertEquals(2000, bank.checkBalance(accountNumber, 1234));
+            Assertions.assertEquals(2000, bank.checkBalance(accountNumber, 1234));
         }
 
         @Test
@@ -100,7 +100,7 @@ public class BankTest {
             int accountNumber = bank.registerAccount("Ada", 1234);
             bank.depositInToAnAccount(accountNumber, 2000);
 
-            assertEquals(0, bank.checkBalance(accountNumber, 9999));
+            Assertions.assertEquals(0, bank.checkBalance(accountNumber, 9999));
         }
     }
 

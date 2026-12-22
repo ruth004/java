@@ -1,6 +1,7 @@
 
-    package DiaryApp;
+    package DiaryApp.test;
 
+    import DiaryApp.src.Entry;
     import org.junit.jupiter.api.Test;
 
     import java.time.LocalDateTime;

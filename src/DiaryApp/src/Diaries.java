@@ -1,4 +1,4 @@
-package DiaryApp;
+package DiaryApp.src;
 
 import java.util.ArrayList;
 import java.util.List;
